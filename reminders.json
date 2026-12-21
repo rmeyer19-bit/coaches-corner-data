@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "game": "🏀 Game day! {team} {vs} {opponent} tonight. Tip-off {time}, arrive by {arrive}. Pelican Park {court}. {jersey}. {note}Let me know if you can't make it...see y'all tonight!",
+ "practice": "🏀 Practice tonight {times}, Pelican Park {court}. {note}Let me know if you can't make it...see y'all there!",
+ "notes": [
+  {
+   "date": "2026-12-21",
+   "team": "lynx",
+   "text": "Heads up: Wednesday practices on Dec 23 and Dec 30 will be 6:30-8:30pm at Brown Gym - Court 2, starting 1 hour earlier than usual."
+  },
+  {
+   "date": "2026-12-23",
+   "team": "lynx",
+   "text": "Heads up: practice starts 1 hour earlier than usual tonight."
+  },
+  {
+   "date": "2026-12-30",
+   "team": "lynx",
+   "text": "Heads up: practice starts 1 hour earlier than usual tonight."
+  }
+ ]
+}
